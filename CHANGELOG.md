@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.23.0-alpha.22](https://github.com/chrisbenincasa/tunarr/compare/v0.23.0-alpha.21...v0.23.0-alpha.22) (2025-11-09)
+
+
+### Features
+
+* expose max-indexing-threads advanced option for search ([0b30a62](https://github.com/chrisbenincasa/tunarr/commit/0b30a62b72898edfe5a1f9e1784bdec0234de079))
+
+
+### Bug Fixes
+
+* add derivedtypes update - forgot to save this file ([2f0c882](https://github.com/chrisbenincasa/tunarr/commit/2f0c882774e5accd34c91a0d92c48d75843bb26b))
+* always report input on API schema parse errors ([5c20e72](https://github.com/chrisbenincasa/tunarr/commit/5c20e72a3054494a3470656751e8a9387cc1ccdf))
+* catch Jellyfin VideoRangeType parse error and default to Unknown ([568594d](https://github.com/chrisbenincasa/tunarr/commit/568594df74b1f17192764a0afd4b05bd717ff177)), closes [#1452](https://github.com/chrisbenincasa/tunarr/issues/1452)
+* disable music video libraries in Manage Libraries ([4f952b6](https://github.com/chrisbenincasa/tunarr/commit/4f952b64f87efbbad7ff066ccaf39f06b5cf92ee))
+* ensure artwork for programs is minted and saved ([db5ec6a](https://github.com/chrisbenincasa/tunarr/commit/db5ec6aa061164a614b5db5cda2b2bf6d7367977))
+* fix form state when switching between slot duration types ([f02fb9b](https://github.com/chrisbenincasa/tunarr/commit/f02fb9b4ba980c1a857b7a51cd15fe1b1760fbc4))
+* only show supported media library types ([b348621](https://github.com/chrisbenincasa/tunarr/commit/b3486219bc95ce02430108c894a12c17feac501b))
+* populate parent entity when querying getProgramGroupingById ([9ea53fb](https://github.com/chrisbenincasa/tunarr/commit/9ea53fbf80c3d50b6753083746da953883585c25))
+* re-implement ChannelProgramGrid on new APIs ([#1456](https://github.com/chrisbenincasa/tunarr/issues/1456)) ([86c305e](https://github.com/chrisbenincasa/tunarr/commit/86c305e2f301b909fa9fc3c25ce77cc1404ee177))
+* remove Plex auto-channel updater ([effcb18](https://github.com/chrisbenincasa/tunarr/commit/effcb1835dad099392ca6ad4418c800c2f36f635))
+* return full parent/grandparent details from getProgramById API ([66c03b2](https://github.com/chrisbenincasa/tunarr/commit/66c03b235c001f1f7ed029ee76a3e252696ce575))
+* revert better-sqlite update ([e0f7162](https://github.com/chrisbenincasa/tunarr/commit/e0f71627601d3d1bef0b0c4d5029dbdb865037a2))
+
 ## [0.23.0-alpha.21](https://github.com/chrisbenincasa/tunarr/compare/v0.23.0-alpha.20...v0.23.0-alpha.21) (2025-11-04)
 
 
