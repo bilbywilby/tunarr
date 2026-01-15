@@ -83,7 +83,7 @@
     "openapi-zod-client": "^1.14.0",
     "ts-essentials": "^9.4.1",
     "typescript": "catalog:",
-    "vite": "^5.4.1",
+    "vite": "^5.4.21",
     "vite-plugin-svgr": "^4.2.0",
     "vitest": "^3.2.4"
   }
